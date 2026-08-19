@@ -1,4 +1,4 @@
-name: rlnoiseattack
+name: mark-verification
 channels:
   - conda-forge
   - defaults
